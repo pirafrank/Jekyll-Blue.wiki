@@ -10,10 +10,11 @@ Static site generators behaves like CMS but after local compiling they output pl
 
 Jekyll Blue supports Github Pages. Read the official doc and this wiki for further information.
 
-## ToC
+## Wiki ToC
 
 - [Quick Start](https://github.com/pirafrank/Jekyll-Blue/wiki/Quick-Start)
 - [Customisation](https://github.com/pirafrank/Jekyll-Blue/wiki/Customisation)
+- [Using the email obfuscation feature](https://github.com/pirafrank/Jekyll-Blue/wiki/Using-email-obfuscation)
 
 ## Changelog
 
