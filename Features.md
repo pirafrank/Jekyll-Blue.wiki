@@ -34,4 +34,4 @@ All features of Jekyll-Now (credits to its author and its contributors), plus:
 - Improved footer
 - ...more I forgot!
 
-Looking how to use one or more features? Please, check the [customisation](https://github.com/pirafrank/Jekyll-Blue/Wiki/Customisation) page.
+Looking how to use one or more features? Please, check the [customisation](https://github.com/pirafrank/Jekyll-Blue/wiki/Customisation) page.
