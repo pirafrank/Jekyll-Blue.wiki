@@ -13,16 +13,16 @@ Jekyll Blue supports Github Pages. Read the official doc and this wiki for furth
 ## Features
 [Full list of features](https://github.com/pirafrank/Jekyll-Blue/wiki/Features).
 
+## Changelog
+
+Please check [release notes](https://github.com/pirafrank/Jekyll-Blue/releases).
+
 ## Wiki ToC
 
 - [Quick Start](https://github.com/pirafrank/Jekyll-Blue/wiki/Quick-Start)
 - [Customisation](https://github.com/pirafrank/Jekyll-Blue/wiki/Customisation)
 - [Using the email obfuscation feature](https://github.com/pirafrank/Jekyll-Blue/wiki/Using-email-obfuscation)
 - [Use custom domains](https://github.com/pirafrank/Jekyll-Blue/wiki/Use-custom-domains)
-
-## Changelog
-
-Please check [release notes](https://github.com/pirafrank/Jekyll-Blue/releases).
 
 ## Downloads
 
