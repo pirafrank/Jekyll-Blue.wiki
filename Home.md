@@ -8,7 +8,7 @@ It's developed as a quick but professional and full-featured way to create a per
 
 Static site generators behaves like CMS but after local compiling they output plain static website in HTML and CSS. This way your website can be securely deployed on any server. Stop worrying about PHP-like exploits!
 
-Jekyll Blue supports Github Pages. Read the official doc and this wiki for further information.
+Jekyll Blue supports Github Pages. Read the [official doc](https://help.github.com/pages) and this wiki for further information.
 
 ## Features
 [Full list of features](https://github.com/pirafrank/Jekyll-Blue/wiki/Features).
