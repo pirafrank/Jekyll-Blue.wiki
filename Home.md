@@ -1,1 +1,24 @@
 Welcome to the Jekyll-Blue wiki!
+
+## About
+
+Jekyll Blue is an overhauled fork of Jekyll Now.
+
+It's developed as a quick but professional and full-featured way to create a personal website. It is based on [Jekyll](http://jekyllrb.com), the popular static site generators.
+
+Static site generators behaves like CMS but after local compiling they output plain static website in HTML and CSS. This way your website can be securely deployed on any server. Stop worrying about PHP-like exploits!
+
+Jekyll Blue supports Github Pages. Read the official doc and this wiki for further information.
+
+## ToC
+
+- [Quick Start](https://github.com/pirafrank/Jekyll-Blue/wiki/Quick-Start)
+- [Customisation](https://github.com/pirafrank/Jekyll-Blue/wiki/Customisation)
+
+## Changelog
+
+Please check [release notes](https://github.com/pirafrank/Jekyll-Blue/releases).
+
+## Downloads
+
+[Downloads available here](https://github.com/pirafrank/Jekyll-Blue/releases).
