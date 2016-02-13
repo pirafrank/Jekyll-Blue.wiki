@@ -1,4 +1,4 @@
-Jekyll Blue is an overhauled fork of Jekyll Now.
+Jekyll Blue is an overhauled fork of [Jekyll Now](https://github.com/barryclark/jekyll-now).
 
 It's developed as a quick but professional and full-featured way to create a personal website. It is based on [Jekyll](http://jekyllrb.com), the popular static site generators.
 
